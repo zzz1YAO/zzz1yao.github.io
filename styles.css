@@ -149,7 +149,6 @@ nav ul {
 
 .profile-text h1,
 section h2,
-.research-item h3,
 .glance-card h3 {
     font-family: "Fraunces", "Georgia", serif;
 }
@@ -193,6 +192,33 @@ section h2,
     color: #24405f;
     font-size: 0.93rem;
     font-weight: 600;
+}
+
+.hero-badges a,
+.experience-advisor a {
+    color: var(--primary);
+    font-weight: 800;
+    text-decoration-color: rgba(181, 138, 50, 0.52);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.hero-badges a {
+    margin-left: 4px;
+}
+
+.hero-badges a:hover,
+.experience-advisor a:hover {
+    color: var(--accent);
+    text-decoration-color: currentColor;
+}
+
+.hero-badges a:focus-visible,
+.experience-advisor a:focus-visible {
+    outline: 3px solid rgba(181, 138, 50, 0.3);
+    outline-offset: 3px;
+    border-radius: 3px;
 }
 
 .profile-links a,
@@ -316,32 +342,6 @@ section h2::after {
     color: var(--accent);
     font-weight: 800;
     margin-bottom: 6px;
-}
-
-.research-areas {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px;
-}
-
-.research-item {
-    padding: 22px;
-    background: rgba(255, 255, 255, 0.6);
-    border: 1px solid rgba(17, 63, 120, 0.08);
-    border-radius: var(--radius-md);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-}
-
-.research-item:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 14px 28px rgba(17, 43, 74, 0.08);
-    border-color: rgba(181, 138, 50, 0.26);
-}
-
-.research-item h3 {
-    margin-bottom: 10px;
-    color: var(--primary);
-    font-size: 1.24rem;
 }
 
 .news-list,
@@ -508,8 +508,7 @@ a:focus-visible {
 
 @media (max-width: 980px) {
     .hero-panel,
-    .about-grid,
-    .research-areas {
+    .about-grid {
         grid-template-columns: 1fr;
     }
 
