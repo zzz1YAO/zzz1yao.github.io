@@ -1,189 +1,220 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ziyi Liu | PhD in HKUST</title>
-    <meta name="description" content="Ziyi Liu's academic homepage. PhD student in Artificial Intelligence at The Hong Kong University of Science and Technology (Guangzhou), researching MLLM agents, data science agents, and other LLM-based systems.">
-    <link rel="canonical" href="https://zzz1yao.github.io/">
-    <meta property="og:title" content="Ziyi Liu | PhD in HKUST">
-    <meta property="og:description" content="PhD student at HKUST (Guangzhou) researching MLLM agents, data science agents, and other LLM-based systems.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://zzz1yao.github.io/">
-    <meta property="og:image" content="https://zzz1yao.github.io/profile.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ziyi Liu | PhD in HKUST">
-    <meta name="twitter:description" content="PhD student at HKUST (Guangzhou) researching MLLM agents, data science agents, and other LLM-based systems.">
-    <meta name="twitter:image" content="https://zzz1yao.github.io/profile.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ziyi Liu | AI PhD Student at HKUST (Guangzhou)</title>
+  <meta name="description" content="Ziyi Liu is a PhD student in Artificial Intelligence at HKUST (Guangzhou) studying multimodal LLM agents and data science agents.">
+  <link rel="canonical" href="https://zzz1yao.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ziyi Liu | AI PhD Student at HKUST (Guangzhou)">
+  <meta property="og:description" content="Research, education and publications on multimodal LLM agents and data science agents.">
+  <meta property="og:url" content="https://zzz1yao.github.io/">
+  <meta property="og:image" content="https://zzz1yao.github.io/profile.jpg">
+  <meta property="og:image:alt" content="Ziyi Liu">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ziyi Liu | AI PhD Student at HKUST (Guangzhou)">
+  <meta name="twitter:description" content="Research, education and publications on multimodal LLM agents and data science agents.">
+  <meta name="twitter:image" content="https://zzz1yao.github.io/profile.jpg">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Restore display preferences before the first paint, including in private browsing.
+    try {
+      const theme = localStorage.getItem('theme')
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme
+      if (localStorage.getItem('language') === 'zh-CN') document.documentElement.lang = 'zh-CN'
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="scripts.js?v=2" defer></script>
 </head>
 <body>
-    <div class="bg-orb bg-orb-a" aria-hidden="true"></div>
-    <div class="bg-orb bg-orb-b" aria-hidden="true"></div>
-    <div class="bg-grid" aria-hidden="true"></div>
-    <div class="container">
-        <header class="hero">
-            <div class="hero-panel">
-                <div class="profile">
-                    <img src="profile.jpg" alt="Portrait of Ziyi Liu" class="profile-img" loading="lazy" decoding="async">
-                    <div class="profile-text">
-                        <p class="eyebrow">Academic Homepage</p>
-                        <h1>Ziyi Liu</h1>
-                        <p class="subtitle">PhD Student in Artificial Intelligence at The Hong Kong University of Science and Technology (Guangzhou)</p>
-                        <p class="profile-meta">My current research focuses on MLLM agents, data science agents, and other LLM-based systems.</p>
-                        <div class="hero-badges" aria-label="Key facts">
-                            <span>HKUST(GZ) PhD, Fall 2026</span>
-                            <span>Supervisor: <a href="https://raymondhliu.github.io/" target="_blank" rel="noopener noreferrer">Hao Liu</a></span>
-                            <span>LLM Agents</span>
-                        </div>
-                        <div class="profile-links">
-                            <a href="mailto:ziyiliu0811@outlook.com"><i class="fas fa-envelope"></i> Email</a>
-                            <a href="https://scholar.google.com/citations?user=P-SiOHsAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap"></i> Scholar</a>
-                            <a href="https://github.com/zzz1YAO" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
-                        </div>
-                    </div>
-                </div>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="3"/>
+      <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/>
+    </symbol>
+    <symbol id="cap" viewBox="0 0 24 24">
+      <path d="m1 9 11-5 11 5-11 5zM5 11v6c4 3 10 3 14 0v-6m3-1v6"/>
+    </symbol>
+    <symbol id="external" viewBox="0 0 24 24">
+      <path d="M6 18 18 6M6 6h12v12"/>
+    </symbol>
+    <symbol id="paper" viewBox="0 0 24 24">
+      <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zm0 0v7h7M8 13h8m-8 4h6"/>
+    </symbol>
+  </svg>
+  <a href="#about" class="skip">
+    <span lang="en">Skip to content</span><span lang="zh-CN">跳到正文</span>
+  </a>
 
-            </div>
-
-            <nav aria-label="Primary">
-                <ul>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#news" class="nav-link">News</a></li>
-                    <li><a href="#publications" class="nav-link">Publications</a></li>
-                    <li><a href="#education" class="nav-link">Education</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
-        </header>
-
-        <section id="about" class="reveal">
-            <h2>About Me</h2>
-            <div class="about-grid">
-                <div class="about-copy">
-                    <p>
-                        I am a PhD student in Artificial Intelligence at The Hong Kong University of Science and Technology (Guangzhou). Before that, I studied Artificial Intelligence at Beijing University of Posts and Telecommunications (BUPT).
-                    </p>
-                    <p>
-                        I am interested in building reliable MLLM and data science agents that can reason over complex information, coordinate tools, and support scientific or analytical workflows.
-                    </p>
-                    <p>
-                        My goal is to make LLM-based systems more capable, dependable, and useful in real-world problem-solving.
-                    </p>
-                </div>
-
-                <div class="glance-card">
-                    <h3>At a Glance</h3>
-                    <ul class="glance-list">
-                        <li>
-                            <span class="glance-label">Next Stop</span>
-                            <strong>PhD in AI at HKUST(GZ)</strong>
-                        </li>
-                        <li>
-                            <span class="glance-label">Supervisor</span>
-                            <strong>Prof. Hao Liu</strong>
-                        </li>
-                        <li>
-                            <span class="glance-label">Interests</span>
-                            <strong>MLLM agents, data science agents, LLMs</strong>
-                        </li>
-                        <li>
-                            <span class="glance-label">Current Base</span>
-                            <strong>Beijing / Guangzhou, China</strong>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="news" class="reveal">
-            <h2>News</h2>
-            <div class="news-list">
-                <div class="news-item">
-                    <div class="news-date">[Jun 2026]</div>
-                    <div class="news-content">
-                        I will join The Hong Kong University of Science and Technology (Guangzhou) as a PhD student in Artificial Intelligence, supervised by Prof. Hao Liu.
-                    </div>
-                </div>
-                <div class="news-item">
-                    <div class="news-date">[Apr 2026]</div>
-                    <div class="news-content">
-                        Our paper, <em>LongVideoAgent: Multi-Agent Reasoning with Long Videos</em>, has been accepted to the Main Conference of ACL 2026.
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="publications" class="reveal">
-            <h2>Selected Publications</h2>
-            <ul class="publication-list">
-                <li class="pub-highlight">
-                    <div class="pub-year">2026</div>
-                    <div class="pub-details">
-                        <div class="pub-title">LongVideoAgent: Multi-Agent Reasoning with Long Videos</div>
-                        <div class="pub-authors"><strong>Runtao Liu</strong>, <strong>Ziyi Liu</strong>, Jiaqi Tang, Yue Ma, Renjie Pi, Jipeng Zhang, Qifeng Chen</div>
-                        <div class="pub-journal"><strong>Annual Meeting of the Association for Computational Linguistics (ACL Main), 2026</strong></div>
-                        <div class="pub-note">Co-first author</div>
-                        <div class="pub-links">
-                            <a href="https://arxiv.org/abs/2512.20618" target="_blank" rel="noopener noreferrer">arXiv</a>
-                            <a href="https://github.com/longvideoagent/LongVideoAgent" target="_blank" rel="noopener noreferrer">Code</a>
-                        </div>
-                    </div>
-                </li>
-            </ul>
-        </section>
-
-        <section id="education" class="reveal">
-            <h2>Education & Experience</h2>
-            <div class="experience-list">
-                <div class="experience-item">
-                    <div class="experience-logo">
-                        <img src="hkust_logo.png" alt="HKUST Guangzhou Logo" class="logo-img logo-img-hkust">
-                    </div>
-                    <div class="experience-details">
-                        <div class="experience-title">PhD in Artificial Intelligence</div>
-                        <div class="experience-org">The Hong Kong University of Science and Technology (Guangzhou)</div>
-                        <div class="experience-time"><em>Fall 2026</em></div>
-                        <div class="experience-advisor">Supervisor: <a href="https://raymondhliu.github.io/" target="_blank" rel="noopener noreferrer">Prof. Hao Liu</a></div>
-                    </div>
-                </div>
-
-                <div class="experience-item">
-                    <div class="experience-logo">
-                        <img src="bupt.png" alt="BUPT Logo" class="logo-img">
-                    </div>
-                    <div class="experience-details">
-                        <div class="experience-title">B.Eng. in Artificial Intelligence</div>
-                        <div class="experience-org">Beijing University of Posts and Telecommunications</div>
-                        <div class="experience-time"><em>2022 - 2026</em></div>
-                        <div class="experience-note">Undergraduate training in artificial intelligence and machine learning.</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="reveal">
-            <h2>Contact</h2>
-            <div class="contact-info">
-                <p><i class="fas fa-envelope"></i> Email: ziyiliu0811@outlook.com</p>
-                <p><i class="fas fa-map-marker-alt"></i> Address: Beijing, China / Guangzhou, China</p>
-                <div class="social-links">
-                    <a href="https://github.com/zzz1YAO" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://scholar.google.com/citations?user=P-SiOHsAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer"><i class="fab fa-google"></i> Google Scholar</a>
-                </div>
-            </div>
-        </section>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a href="#about" class="brand"><img src="mark.svg" alt="" width="40" height="34">Ziyi Liu</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about"><span lang="en">About</span><span lang="zh-CN">简介</span></a>
+        <a href="#news"><span lang="en">News</span><span lang="zh-CN">动态</span></a>
+        <a href="#education"><span lang="en">Education</span><span lang="zh-CN">教育经历</span></a>
+        <a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a>
+        <a href="#contact"><span lang="en">Contact</span><span lang="zh-CN">联系方式</span></a>
+      </nav>
+      <div class="controls" hidden>
+        <button type="button" id="language">
+          <span lang="en">中文</span><span lang="zh-CN">EN</span>
+        </button>
+        <button type="button" id="theme">
+          <svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M20.8 13.2a9 9 0 0 1-10-10A9 9 0 1 0 20.8 13.2Z"/>
+          </svg>
+          <svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/>
+          </svg>
+          <span class="visually-hidden"><span lang="en">Dark mode</span><span lang="zh-CN">深色模式</span></span>
+        </button>
+        <button type="button" id="menu" aria-controls="navigation" aria-expanded="false">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          <span class="visually-hidden"><span lang="en">Menu</span><span lang="zh-CN">菜单</span></span>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <footer>
-        <p>&copy; 2026 Ziyi Liu. All rights reserved.</p>
-        <p>Last updated: <span id="last-updated">2026-06-12</span></p>
-    </footer>
+  <main>
+    <section class="intro" id="about" aria-labelledby="name" tabindex="-1">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="wrap profile">
+        <h1 id="name">Ziyi Liu<span aria-hidden="true">.</span></h1>
+        <div class="portrait">
+          <img src="profile.jpg" width="1279" height="1706" fetchpriority="high" alt="Ziyi Liu">
+        </div>
+        <div class="bio">
+          <p lang="en">I’m a PhD student in Artificial Intelligence at <a href="https://www.hkust-gz.edu.cn/">HKUST (Guangzhou)</a>, advised&nbsp;by <a href="https://raymondhliu.github.io/" target="_blank" rel="noopener noreferrer">Prof.&nbsp;Hao&nbsp;Liu</a>.</p>
+          <p lang="zh-CN">我在<a href="https://www.hkust-gz.edu.cn/">香港科技大学（广州）</a>攻读人工智能博士学位，导师是 <a href="https://raymondhliu.github.io/" target="_blank" rel="noopener noreferrer">Hao Liu 教授</a>。</p>
+          <p lang="en">I work on <strong>multimodal LLM agents</strong> and <strong>data science agents</strong>. I study how they choose tools, analyze data, and draw reliable conclusions.</p>
+          <p lang="zh-CN">我主要研究<strong>多模态大语言模型智能体</strong>和<strong>数据科学智能体</strong>，关注它们如何选择工具、分析数据并得出可靠的结论。</p>
+        </div>
+        <div class="links">
+          <a class="email-link" href="mailto:ziyiliu0811@outlook.com">
+            <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+            <span lang="en">Email</span><span lang="zh-CN">邮件</span>
+          </a>
+          <a href="https://scholar.google.com/citations?user=P-SiOHsAAAAJ" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="#cap"/></svg>
+            <span lang="en">Google Scholar</span><span lang="zh-CN">谷歌学术</span>
+          </a>
+          <a href="https://github.com/zzz1YAO" target="_blank" rel="noopener noreferrer">
+            <svg class="icon github" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.4 5.8.5.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
 
-    <script src="scripts.js"></script>
+    <div class="wrap details">
+      <section id="news" aria-labelledby="news-title">
+        <h2 id="news-title">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M3 10h4l13-6v16L7 14H3a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1ZM7 10v4m-2 0 2 6h4l-2-5m13-5v4"/>
+          </svg>
+          <span lang="en">News</span><span lang="zh-CN">动态</span>
+        </h2>
+        <ul class="news-list">
+          <li>
+            <span class="date"><span lang="en">Fall 2026</span><span lang="zh-CN">2026 年秋</span></span>
+            <p lang="en">I started my PhD at HKUST (Guangzhou).</p>
+            <p lang="zh-CN">我开始在香港科技大学（广州）攻读博士学位。</p>
+          </li>
+          <li>
+            <time class="date" datetime="2026-04"><span lang="en">Apr 2026</span><span lang="zh-CN">2026 年 4 月</span></time>
+            <p lang="en">Our paper on reasoning over long videos was accepted to ACL&nbsp;2026&nbsp;(Main).</p>
+            <p lang="zh-CN">我们关于长视频推理的论文被 ACL&nbsp;2026 主会接收。</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">
+          <svg class="icon" aria-hidden="true"><use href="#cap"/></svg>
+          <span lang="en">Education</span><span lang="zh-CN">教育经历</span>
+        </h2>
+        <ul class="schools">
+          <li>
+            <img src="hkust_logo.png" width="181" height="278" alt="">
+            <div>
+              <h3 lang="en">The Hong Kong University of Science and Technology (Guangzhou)</h3>
+              <h3 lang="zh-CN">香港科技大学（广州）</h3>
+              <p lang="en">PhD in Artificial Intelligence</p>
+              <p lang="zh-CN">人工智能博士研究生</p>
+            </div>
+            <span class="date"><span lang="en">Fall 2026 – Present</span><span lang="zh-CN">2026 年秋至今</span></span>
+          </li>
+          <li>
+            <img src="bupt.png" width="426" height="426" alt="">
+            <div>
+              <h3 lang="en">Beijing University of Posts and Telecommunications</h3>
+              <h3 lang="zh-CN">北京邮电大学</h3>
+              <p lang="en">B.Eng. in Artificial Intelligence</p>
+              <p lang="zh-CN">人工智能专业，工学学士</p>
+            </div>
+            <span class="date">2022 – 2026</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">
+          <svg class="icon" aria-hidden="true"><use href="#paper"/></svg>
+          <span lang="en">Publications</span><span lang="zh-CN">论文</span>
+        </h2>
+        <ol class="papers">
+          <li>
+            <h3>LongVideoAgent: Multi-Agent Reasoning with Long Videos</h3>
+            <p>Runtao Liu<sup>*</sup>, <strong>Ziyi Liu</strong><sup>*</sup>, Jiaqi Tang, Yue Ma, Renjie Pi, Jipeng Zhang, Qifeng&nbsp;Chen</p>
+            <p class="venue">ACL 2026 <span lang="en">Main</span><span lang="zh-CN">主会</span> <span aria-hidden="true">·</span> <span lang="en">* Equal contribution</span><span lang="zh-CN">* 共同第一作者</span></p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2512.20618" target="_blank" rel="noopener noreferrer">arXiv <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://github.com/longvideoagent/LongVideoAgent" target="_blank" rel="noopener noreferrer">
+                <span lang="en">Code</span><span lang="zh-CN">代码</span>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </a>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">
+          <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+          <span lang="en">Contact</span><span lang="zh-CN">联系方式</span>
+        </h2>
+        <div class="contact-info">
+          <div class="address">
+            <a href="mailto:ziyiliu0811@outlook.com">ziyiliu0811@outlook.com</a>
+            <button type="button" id="copy" hidden>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 1"/></svg>
+              <span class="visually-hidden"><span lang="en">Copy email address</span><span lang="zh-CN">复制邮箱地址</span></span>
+            </button>
+            <span role="status" class="copy-status"></span>
+          </div>
+          <p>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>
+            </svg>
+            <span lang="en">Guangzhou &amp; Beijing, China</span><span lang="zh-CN">中国，广州与北京</span>
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Ziyi Liu</p>
+      <a href="#about">
+        <span lang="en">Back to top</span><span lang="zh-CN">返回顶部</span>
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+      </a>
+    </div>
+  </footer>
 </body>
 </html>
